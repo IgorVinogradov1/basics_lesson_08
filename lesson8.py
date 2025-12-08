@@ -3,7 +3,6 @@ import json
 import requests
 import folium
 from geopy.distance import lonlat, distance
-from pprint import pprint
 from dotenv import load_dotenv
 
 
